@@ -30,6 +30,6 @@
     "sass": "^1.105.0",
     "start-server-and-test": "^3.0.13",
     "vite": "^8.0.16",
-    "vitest": "^5.0.0"
+    "vitest": "^5.1.2"
   }
 }
